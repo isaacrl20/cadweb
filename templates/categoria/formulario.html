@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block titulo_conteudo %} Formulário de Categoria {% endblock titulo_conteudo %}
+
+{% block conteudo %}
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="btn btn-primary" type="submit">Enviar</button>
+</form>
+
+{% endblock conteudo %}
